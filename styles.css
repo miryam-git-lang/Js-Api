@@ -1,0 +1,52 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 24px;
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    background: #f5f7fb;
+    color: #1f2937;
+}
+
+#FetchDay,
+#FetchMonth {
+    padding: 10px 14px;
+    margin: 0 8px 12px 0;
+    border: none;
+    border-radius: 8px;
+    background: #2563eb;
+    color: #ffffff;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+#FetchDay:hover,
+#FetchMonth:hover {
+    background: #1d4ed8;
+}
+
+#data-container {
+    display: grid;
+    gap: 12px;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+}
+
+.timings {
+    background: #ffffff;
+    border: 1px solid #dbe1ea;
+    border-radius: 10px;
+    padding: 14px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.timings h3 {
+    margin: 0 0 8px;
+    font-size: 16px;
+}
+
+.timings p {
+    margin: 6px 0;
+    font-size: 14px;
+}
